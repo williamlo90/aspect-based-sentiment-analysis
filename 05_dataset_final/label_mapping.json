@@ -1,0 +1,12 @@
+{
+  "aspek_to_id": {
+    "Mitigasi": 0,
+    "Tanggap Darurat": 1,
+    "Pemulihan": 2,
+    "Lainnya": 3
+  },
+  "sentimen_to_id": {
+    "Negatif": 0,
+    "Positif": 1
+  }
+}

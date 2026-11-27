@@ -1,0 +1,57 @@
+{
+  "schema": "thesis-portfolio-evidence-v1",
+  "preserved_original_files_verified": 22,
+  "split_counts": {
+    "train": {
+      "rows": 1238,
+      "aspect": {
+        "Lainnya": 159,
+        "Tanggap Darurat": 447,
+        "Mitigasi": 486,
+        "Pemulihan": 146
+      },
+      "sentiment": {
+        "Negatif": 842,
+        "Positif": 396
+      }
+    },
+    "val": {
+      "rows": 219,
+      "aspect": {
+        "Tanggap Darurat": 78,
+        "Mitigasi": 83,
+        "Lainnya": 32,
+        "Pemulihan": 26
+      },
+      "sentiment": {
+        "Positif": 71,
+        "Negatif": 148
+      }
+    },
+    "test": {
+      "rows": 365,
+      "aspect": {
+        "Mitigasi": 141,
+        "Pemulihan": 42,
+        "Tanggap Darurat": 131,
+        "Lainnya": 51
+      },
+      "sentiment": {
+        "Negatif": 247,
+        "Positif": 118
+      }
+    }
+  },
+  "opinion_ids_disjoint": true,
+  "csv_sha256": {
+    "05_dataset_final/train_universal.csv": "d58e63f6e6ba896f2e5ae157e701bc8f68a7c9a6ee546890c180193f0eb86fb8",
+    "05_dataset_final/val_universal.csv": "09474c019941832563dadc2a06e6f0e92a5ac624c9dfab4858c41ce1be04b724",
+    "05_dataset_final/test_universal.csv": "8bb96c1f8b9ae37ab15b90e668a7714c8f449c6126e1c1584c7a7ab0cb5f1c8f"
+  },
+  "metric_scope": "Original saved test classification reports; test class supports match the included final CSV. Predictions/checkpoints were not rerun.",
+  "saved_macro_f1": {
+    "sentiment": 0.9812,
+    "aspect": 0.8702,
+    "joint": 0.8326
+  }
+}

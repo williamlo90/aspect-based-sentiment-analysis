@@ -1,0 +1,55 @@
+{
+  "schema": "portfolio-screenshots-v1",
+  "project": "Project 7 - Aspect-Based Sentiment Analysis",
+  "capture": "Stored application captures and real saved notebook outputs; no training or inference is executed.",
+  "screenshots": [
+    {
+      "file": "01-data-split.png",
+      "title": "Shared labeled dataset split",
+      "source": "04_modeling_dan_pipeline/02_model_aspek_indobert.ipynb",
+      "cells": [
+        6
+      ],
+      "caption": "Final model notebook: 1,238 train, 219 validation and 365 test opinions. Its recorded class counts match the included final CSV splits."
+    },
+    {
+      "file": "02-sentiment-results.png",
+      "title": "Sentiment classification",
+      "source": "04_modeling_dan_pipeline/01_model_sentimen_indobert.ipynb",
+      "cells": [
+        40,
+        41
+      ],
+      "caption": "Saved thesis evaluation: sentiment classification report and confusion matrix on 365 held-out opinions."
+    },
+    {
+      "file": "03-aspect-results.png",
+      "title": "Aspect classification",
+      "source": "04_modeling_dan_pipeline/02_model_aspek_indobert.ipynb",
+      "cells": [
+        40,
+        41
+      ],
+      "caption": "Saved thesis evaluation: four disaster-response aspects, with per-class performance and confusion matrix."
+    },
+    {
+      "file": "04-joint-evaluation.png",
+      "title": "Joint aspect–sentiment evaluation",
+      "source": "04_modeling_dan_pipeline/03_pipeline_gabungan_aspek_sentimen.ipynb",
+      "cells": [
+        9,
+        11
+      ],
+      "caption": "Joint macro-F1 is 0.8326; separate sentiment/aspect scores measure different tasks."
+    },
+    {
+      "file": "05-training-curves.png",
+      "title": "Sentiment training curves",
+      "source": "04_modeling_dan_pipeline/01_model_sentimen_indobert.ipynb",
+      "cells": [
+        32
+      ],
+      "caption": "Training curves embedded in the original thesis notebook. No training or predictions are rerun by screenshot capture."
+    }
+  ]
+}

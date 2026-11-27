@@ -1,0 +1,9 @@
+# Source-notebook training dependencies; not a historical environment lock.
+torch
+transformers
+datasets
+optuna
+scikit-learn
+pandas
+numpy
+accelerate

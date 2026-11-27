@@ -1,0 +1,14 @@
+{
+  "opinions": 1822,
+  "splits": {
+    "train": 1238,
+    "validation": 219,
+    "test": 365
+  },
+  "macro_f1": {
+    "sentiment": 0.9812,
+    "aspect": 0.8702,
+    "joint": 0.8326
+  },
+  "scope": "Saved thesis-run reports on the same 365 held-out opinions. Individual-task scores differ from joint correctness."
+}

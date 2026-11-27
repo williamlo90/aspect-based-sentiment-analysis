@@ -1,0 +1,91 @@
+{
+  "schema": "portfolio-screenshot-evidence-v1",
+  "project": "Project 7 - Aspect-Based Sentiment Analysis",
+  "rendered_at": "2026-11-19T18:21:25.696Z",
+  "model_executions": 0,
+  "screenshots": [
+    {
+      "file": "01-data-split.png",
+      "title": "Shared labeled dataset split",
+      "source": "04_modeling_dan_pipeline/02_model_aspek_indobert.ipynb",
+      "cells": [
+        6
+      ],
+      "caption": "Final model notebook: 1,238 train, 219 validation and 365 test opinions. Its recorded class counts match the included final CSV splits.",
+      "kind": "saved-notebook-output",
+      "sha256": "ccfce0a6ef20502f20cd5118e5cc26adf38a814fe7d6d17be214723dce6b386b",
+      "source_sha256": "17d027247b0fb27c465829063f3bf4103e5d6f3231ed14ddccbeef152f0ba116",
+      "report": "reports/01-data-split.html",
+      "report_sha256": "b28d13fbc77a0e4e1672f77a618632cf01f39f31165944eab6df02df18a1aee4",
+      "width": 1280,
+      "height": 1051
+    },
+    {
+      "file": "02-sentiment-results.png",
+      "title": "Sentiment classification",
+      "source": "04_modeling_dan_pipeline/01_model_sentimen_indobert.ipynb",
+      "cells": [
+        40,
+        41
+      ],
+      "caption": "Saved thesis evaluation: sentiment classification report and confusion matrix on 365 held-out opinions.",
+      "kind": "saved-notebook-output",
+      "sha256": "27235248511e9ce587781121af7a11bcf31423393d37b06080c3728b4d49e8f3",
+      "source_sha256": "2b6ab0f69e50a22f0fa7770e69718ba6572e63c72ccb060cc054f5dd024d6fd2",
+      "report": "reports/02-sentiment-results.html",
+      "report_sha256": "4261cd3739f9bff683fc37501142d9e8faa8e4cb037d6363b6b80008bc0d940a",
+      "width": 1280,
+      "height": 1191
+    },
+    {
+      "file": "03-aspect-results.png",
+      "title": "Aspect classification",
+      "source": "04_modeling_dan_pipeline/02_model_aspek_indobert.ipynb",
+      "cells": [
+        40,
+        41
+      ],
+      "caption": "Saved thesis evaluation: four disaster-response aspects, with per-class performance and confusion matrix.",
+      "kind": "saved-notebook-output",
+      "sha256": "20e5ca66ba91b156751853f8388313c485eec494247b96553107635f478a37ed",
+      "source_sha256": "17d027247b0fb27c465829063f3bf4103e5d6f3231ed14ddccbeef152f0ba116",
+      "report": "reports/03-aspect-results.html",
+      "report_sha256": "a6fe826831f79107b7eddc58bd557436b8a78f12bb8db474e3c989efae4cacc8",
+      "width": 1280,
+      "height": 1355
+    },
+    {
+      "file": "04-joint-evaluation.png",
+      "title": "Joint aspect–sentiment evaluation",
+      "source": "04_modeling_dan_pipeline/03_pipeline_gabungan_aspek_sentimen.ipynb",
+      "cells": [
+        9,
+        11
+      ],
+      "caption": "Joint macro-F1 is 0.8326; separate sentiment/aspect scores measure different tasks.",
+      "kind": "saved-notebook-output",
+      "sha256": "3bda9407c92415f3bd1cd67f80bb34cb5ec19620d61883c9e2f71ee853bd1b54",
+      "source_sha256": "4f2fd79c6fc645b4862876c6d09c4f95d18239076f29c4bd8ca46cf3e19eb755",
+      "report": "reports/04-joint-evaluation.html",
+      "report_sha256": "0f62516fc5607ae2fded8a73df65dbdab5f20441c925f59ff6e630fedf93d9c8",
+      "width": 1280,
+      "height": 2228
+    },
+    {
+      "file": "05-training-curves.png",
+      "title": "Sentiment training curves",
+      "source": "04_modeling_dan_pipeline/01_model_sentimen_indobert.ipynb",
+      "cells": [
+        32
+      ],
+      "caption": "Training curves embedded in the original thesis notebook. No training or predictions are rerun by screenshot capture.",
+      "kind": "saved-notebook-output",
+      "sha256": "25fdfb3962bb7f896d5b1d0c49e159dc79136ac3bf7890cfb29fa9356262d517",
+      "source_sha256": "2b6ab0f69e50a22f0fa7770e69718ba6572e63c72ccb060cc054f5dd024d6fd2",
+      "report": "reports/05-training-curves.html",
+      "report_sha256": "26a697910a423edd1a1d839b58dc0bbf75ff62b82518dbd5a472221156a63614",
+      "width": 1280,
+      "height": 1328
+    }
+  ]
+}
